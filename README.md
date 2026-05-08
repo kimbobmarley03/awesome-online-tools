@@ -74,6 +74,7 @@
 - [JSON Viewer](https://json-viewer.autocompany.workers.dev) - 在线 JSON 格式化查看器，支持语法高亮和折叠
 - [DNS Propagation Checker](https://dns-propagation-checker.autocompany.workers.dev) - 全球 DNS 传播检查，支持 A/AAAA/CNAME/MX/NS/TXT 记录
 - [SSL Certificate Monitor](https://ssl-certificate-monitor.autocompany.workers.dev) - SSL/TLS 证书到期监控，提前预警
+- [DevPick](https://devpick.sh/) - Free privacy-friendly developer toolbox with JSON, Base64, QR code, PDF, cron, regex, and SEO utilities that run in the browser.
 
 ## Interesting
 
